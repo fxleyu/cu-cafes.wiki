@@ -1,1 +1,1 @@
-- [Spring](https://github.com/fxleyu/cu-cafes/wiki/Spring-相关内容)
+- [Spring](https://github.com/fxleyu/cu-cafes/wiki/Spring)
