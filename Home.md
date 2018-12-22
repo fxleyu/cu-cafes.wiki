@@ -5,5 +5,6 @@
 - Java 基础
   - [Java Thread](https://github.com/fxleyu/cu-cafes/wiki/Java-Thread)
   - [Java 并发容器](https://github.com/fxleyu/cu-cafes/wiki/Java-并发容器)
+  - [Java 原子操作类](https://github.com/fxleyu/cu-cafes/wiki/Java-原子操作类)
 - Spring
   - [Spring 事务](https://github.com/fxleyu/cu-cafes/wiki/Spring-事务)
