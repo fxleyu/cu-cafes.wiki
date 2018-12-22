@@ -4,5 +4,6 @@
 ## 技术栈
 - Java 基础
   - [Java Thread](https://github.com/fxleyu/cu-cafes/wiki/Java-Thread)
+  - [Java 并发容器](https://github.com/fxleyu/cu-cafes/wiki/Java-并发容器)
 - Spring
   - [Spring 事务](https://github.com/fxleyu/cu-cafes/wiki/Spring-事务)
